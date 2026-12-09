@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "title": "夜班",
+    "format": "short",
+    "genre": ["悬疑"],
+    "tone": "冷峻",
+    "target_length": "60 集 × 90 秒",
+    "platform": "竖屏",
+    "audience": "成人",
+    "rating": "全年龄",
+    "art_style": {
+      "style": "cinematic realism",
+      "palette": "desaturated teal and amber",
+      "lighting": "single practical source, hard shadows",
+      "render": "35mm film grain, shallow depth of field, 8k",
+      "reference": "《夜班》概念稿（示例值，替换为你的参考片）",
+      "source_images": [],
+      "extracted": {
+        "medium": "",
+        "line": "",
+        "color": "",
+        "light": "",
+        "texture": "",
+        "composition": ""
+      }
+    }
+  },
+  "logline": "夜班保安陈默想查清每晚三点自动放行的空白卡，物业要他闭嘴，查下去他会失去这份工和唯一肯作证的人。",
+  "theme": {
+    "premise": "装作没看见就能保住饭碗",
+    "counter": "沉默也是一种签字",
+    "synthesis": "他把自己的名字写进登记本，认下不属于他的错"
+  },
+  "world": {
+    "era": "当代",
+    "place": "南方某市一栋写字楼",
+    "power_structure": "物业公司管保安队，保安队管夜间门禁",
+    "rules": [
+      {
+        "id": "R1",
+        "rule": "凌晨三点门禁会自行放行一张空白卡",
+        "consequence": "放行后监控固定缺失 17 秒"
+      },
+      {
+        "id": "R2",
+        "rule": "夜班保安交接必须手写登记本，不得电子录入",
+        "consequence": "登记本是唯一可核对的夜间记录"
+      },
+      {
+        "id": "R3",
+        "rule": "物业对夜班异常只做口头处理，不留书面回复",
+        "consequence": "上报者拿不到任何书面证据"
+      }
+    ],
+    "taboos": ["不问三点门禁为什么开", "不在登记本上写别人的名字"],
+    "verifiable_facts": [
+      { "fact": "写字楼夜班保安常规巡检为每两小时一次", "source": "行业常识" },
+      { "fact": "门禁系统断电重启后会有短暂失控窗口", "source": "待核" },
+      { "fact": "南方回南天地面返潮，楼道踢脚线发黑", "source": "生活常识" },
+      { "fact": "老式写字楼监控硬盘多为循环覆盖，约 7 天一轮", "source": "待核" },
+      { "fact": "保安交接班登记本一般由当班人签名并记时间", "source": "行业常识" }
+    ]
+  },
+  "characters": [
+    {
+      "id": "C1",
+      "name": "陈默",
+      "age": "43",
+      "identity": "夜班保安",
+      "want": "查清每晚三点放行的那张空白卡是谁签的",
+      "fear": "被辞退后再找不到能养活女儿的工作",
+      "wound": "十年前他替人顶了一次签字，丢了第一份正经工作",
+      "secret": "他认得出登记本上那笔迹是自己的",
+      "arc": {
+        "from": "把登记本当差事的混日子保安",
+        "to": "宁可丢工作也要把名字写在该写的位置"
+      },
+      "voice": {
+        "sentence": "短句，一句话不超过 12 字，几乎不用形容词",
+        "verbal_tics": ["登记一下", "按规矩来"],
+        "forbidden": ["抒情长句", "网络流行语", "主动道歉"],
+        "knowledge_limit": "不懂网络技术，不提专业术语"
+      },
+      "status": "alive",
+      "death_scene": null,
+      "relations": [
+        { "to": "C2", "type": "上下级", "tension": "李队要他闭嘴但要他签字" }
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "李队",
+      "age": "51",
+      "identity": "保安队长",
+      "want": "把这栋楼的夜班异常压到交班为止",
+      "fear": "上面追责时自己成为唯一担责的人",
+      "wound": "上一家物业出事，他被当成替罪的那一个",
+      "secret": "他早知道三点门禁的事，且签过一次字",
+      "arc": {
+        "from": "凡事压下去的老油条",
+        "to": "第一次把责任写在自己名下"
+      },
+      "voice": {
+        "sentence": "长句，带官腔，爱用'按流程'",
+        "verbal_tics": ["按流程", "这事儿我知道了"],
+        "forbidden": ["脏话", "承认自己怕"],
+        "knowledge_limit": "不谈技术细节，只说责任"
+      },
+      "status": "alive",
+      "death_scene": null,
+      "relations": [
+        { "to": "C1", "type": "上下级", "tension": "他需要陈默签名背书" }
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "小周",
+      "age": "26",
+      "identity": "监控室值班员",
+      "want": "攒够钱离开这座城市",
+      "fear": "被卷进责任里赔不起",
+      "wound": "第一次值班就遇上缺录像，被扣了整月工资",
+      "secret": "他私存了一份缺失 17 秒的原始录像",
+      "arc": { "from": "只求不出事", "to": "把录像交出去" },
+      "voice": {
+        "sentence": "中短句，语速快，爱反问",
+        "verbal_tics": ["你懂我意思吧", "不是我说"],
+        "forbidden": ["长篇解释"],
+        "knowledge_limit": "懂监控设备操作，不懂物业流程"
+      },
+      "status": "alive",
+      "death_scene": null,
+      "relations": [
+        { "to": "C1", "type": "同事", "tension": "他怕陈默把他供出去" }
+      ]
+    }
+  ],
+  "timeline": [
+    { "id": "T1", "when": "第一夜 02:40", "event": "陈默接班，登记本翻到空白页", "scene": 1 },
+    { "id": "T2", "when": "第一夜 03:00", "event": "门禁自行放行空白卡", "scene": 2 },
+    { "id": "T3", "when": "第二夜 03:05", "event": "监控缺 17 秒，小周私存原始文件", "scene": 4 }
+  ],
+  "locations": [
+    {
+      "id": "L1",
+      "name": "写字楼大堂",
+      "desc": "挑高六米，前台左侧是门禁闸机，右侧是保安桌，桌面一本硬壳登记本",
+      "time_variants": ["夜", "日"]
+    },
+    {
+      "id": "L2",
+      "name": "地下停车场",
+      "desc": "B2 层，日光灯半数不亮，柱子编号 B2-17",
+      "time_variants": ["夜"]
+    },
+    {
+      "id": "L3",
+      "name": "监控室",
+      "desc": "十二块屏幕，最右一块对着门禁闸机，桌上有半杯凉茶",
+      "time_variants": ["夜"]
+    }
+  ],
+  "props": [
+    {
+      "id": "P1",
+      "name": "空白卡",
+      "function": "三点被放行的无记名门禁卡",
+      "states": ["空白", "被写号", "被折断"],
+      "owner": "不明"
+    },
+    {
+      "id": "P2",
+      "name": "登记本",
+      "function": "夜间唯一书面记录",
+      "states": ["空白页", "写满", "被撕页"],
+      "owner": "保安队"
+    }
+  ],
+  "foreshadow": [
+    { "id": "F1", "what": "登记本第三页出现陈默自己明天的笔迹", "setup_scene": 2, "payoff_scene": 5, "status": "planted" },
+    { "id": "F2", "what": "小周桌上那半杯凉茶从没换过", "setup_scene": 4, "payoff_scene": 6, "status": "planted" },
+    { "id": "F3", "what": "停车场柱子 B2-17 上的划痕高度与人齐眉", "setup_scene": 3, "payoff_scene": null, "status": "planted" }
+  ],
+  "seven_elements": {
+    "characters": {
+      "lead": "C1",
+      "antagonist": "C2",
+      "supporting": ["C3"],
+      "note": "三人各有欲望，弧光落在陈默与李队身上"
+    },
+    "cause": {
+      "inciting": "第一夜三点，门禁放行一张空白卡，登记本上多了陈默明天的笔迹",
+      "root": "十年前他替人顶过一次签字，这次他不想再当那个签字的人"
+    },
+    "process": {
+      "setup": "陈默接班，把登记本当差事",
+      "develop": "他试图上报，被李队压下来",
+      "climax": "李队逼他在登记本上补签，他把自己的名字写在缺页那一栏",
+      "climax_scene": 5,
+      "resolution": "他丢了工作，但登记本第一次记下了真话"
+    },
+    "environment": {
+      "natural": "回南天，夜里有雾，楼道地面返潮",
+      "social": "物业公司层层压责，保安是最后一环，谁签字谁担责"
+    },
+    "time": {
+      "era": "当代",
+      "span": "两夜共 6 小时",
+      "key_dates": ["第一夜 02:40 接班", "第二夜 03:05 缺录像"]
+    },
+    "place": { "main": "写字楼大堂", "secondary": ["地下停车场", "监控室"] },
+    "result": {
+      "outcome": "陈默被辞退，登记本上留下他补签的那一栏",
+      "cost": "他失去了这份工，也失去了下一次能作证的机会"
+    }
+  },
+  "info_asymmetry": [
+    { "scene": 2, "audience_knows": "空白卡是被人放行的", "character_knows": "陈默只看到门自己开了" },
+    { "scene": 5, "audience_knows": "李队早知道这事", "character_knows": "陈默以为李队刚知情" },
+    { "scene": 6, "audience_knows": "录像还能还原", "character_knows": "陈默以为证据没了" }
+  ],
+  "motifs": [
+    { "id": "M1", "image": "硬壳登记本的纸边", "meaning": "签字即担责", "appearances": [1, 2, 5, 6] }
+  ]
+}
