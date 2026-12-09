@@ -71,7 +71,7 @@ python3 skills/auto-screenplay/scripts/continuity_check.py ./projects/夜班
 # 4. 交给 minimax-h3-ref-prompt：出资产索引 + 15s 分段提示词 + 参考音色
 ```
 
-想先看成品长什么样，直接翻 `examples/夜班/`：`bible.json`、`scenes/S001-S006.md`、`assets/character-prompts.md`、`h3/第01集_H3视频提示词_15s分段.md` 都是完整可读的。确认环境没问题就跑自检：
+想先看成品长什么样，直接翻 `examples/夜班/`：`bible.json`、`scenes/S001-S006.md`、`assets/character-prompts.json`、`h3/第01集_H3视频提示词_15s分段.md` 都是完整可读的。确认环境没问题就跑自检：
 
 ```bash
 bash verify.sh
