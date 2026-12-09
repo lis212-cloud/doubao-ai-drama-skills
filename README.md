@@ -25,7 +25,13 @@ skills/
     assets/segment-template.md # 每写一段新提示词前复制套用
     agents/                   # doubao.yaml / openai.yaml
 docs/
-  结合使用说明.md              # 本文档：双技能串联的完整落地手册
+  结合使用说明.md              # 双技能串联的完整落地手册
+examples/
+  夜班/                        # 能跑通的示例工程（3 场 × 2 集）：剧本 + 资产 + H3 分段
+install.sh                     # 一键安装两个技能到用户技能目录
+verify.sh                      # 自检：查文件 → 装临时目录 → 在示例上真跑 6 个脚本
+DEPENDENCIES.md                # 依赖与环境说明（只需 Python 3，无第三方库）
+文件清单.md                    # 逐文件字节数
 ```
 
 ## 安装
@@ -37,7 +43,14 @@ mkdir -p ~/.doubao/agent_mode/workspace/.user_skills
 cp -r skills/auto-screenplay skills/minimax-h3-ref-prompt ~/.doubao/agent_mode/workspace/.user_skills/
 ```
 
-`auto-screenplay` 的脚本需要 Python 3.9+，只用标准库，无需额外依赖：
+或者一条命令装完（默认装到 `~/.doubao/agent_mode/workspace/.user_skills`，可传目标路径）：
+
+```bash
+bash install.sh
+bash install.sh /你的/技能目录
+```
+
+`auto-screenplay` 的脚本需要 Python 3.8+，只用标准库，无第三方依赖（详见 `DEPENDENCIES.md`）：
 
 ```bash
 python3 skills/auto-screenplay/scripts/init_project.py ./我的短剧 --title "夜班" --format short --episodes 12
@@ -47,16 +60,33 @@ python3 skills/auto-screenplay/scripts/init_project.py ./我的短剧 --title "�
 
 ```bash
 # 1. 建项目骨架
-python3 scripts/init_project.py ./projects/夜班 --title "夜班" --format short --episodes 12
+python3 skills/auto-screenplay/scripts/init_project.py ./projects/夜班 --title "夜班" --format short --episodes 12
 
 # 2. 打开技能对话：给一句话创意，让 auto-screenplay 立项 → 建库 → 结构 → 前 5 集样片
 
 # 3. 样片通过后批量出稿，每集开写前过门禁
-python3 scripts/check_episode.py ./projects/夜班 --ep 3
-python3 scripts/continuity_check.py ./projects/夜班
+python3 skills/auto-screenplay/scripts/check_episode.py ./projects/夜班 --ep 3
+python3 skills/auto-screenplay/scripts/continuity_check.py ./projects/夜班
 
 # 4. 交给 minimax-h3-ref-prompt：出资产索引 + 15s 分段提示词 + 参考音色
 ```
+
+想先看成品长什么样，直接翻 `examples/夜班/`：`bible.json`、`scenes/S001-S006.md`、`assets/character-prompts.md`、`h3/第01集_H3视频提示词_15s分段.md` 都是完整可读的。确认环境没问题就跑自检：
+
+```bash
+bash verify.sh
+```
+
+## 六个脚本各管什么
+
+| 脚本 | 作用 | 关键参数 |
+| --- | --- | --- |
+| `init_project.py` | 建库：bible / outline / scenes.csv / reports / pilot-lock | `--format feature\|series\|short\|stage\|audio`、`--episodes N` |
+| `continuity_check.py` | 一审：场次表与正文对不上、伏笔没回收、情绪峰值位置 | `--quiet` |
+| `check_seven.py` | 二审：七要素完整性（人物/起因/经过/环境/时间/地点/结果） | — |
+| `check_episode.py` | 门禁：单集开写前查计划卡与场次是否齐 | `--ep N` |
+| `build_asset_prompts.py` | 出人物/场景/道具英文提示词，并自检字数与顺序 | `--init` 生成骨架 |
+| `export_screenplay.py` | 导出成稿 | `--ep 1-5`、`--html`、`--split`、`--out` |
 
 ## 口径提醒
 
