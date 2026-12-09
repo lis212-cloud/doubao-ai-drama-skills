@@ -1,0 +1,7 @@
+interface:
+  display_name: "H3多参考提示词生成"
+  short_description: "Minimax H3 Ref2VA 多参考分段提示词、资产与音色锚点"
+  default_prompt: "使用 $minimax-h3-ref-prompt 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
