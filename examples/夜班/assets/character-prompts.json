@@ -1,0 +1,87 @@
+{
+  "art_style": {
+    "style": "cinematic realism",
+    "palette": "desaturated teal and amber",
+    "lighting": "single practical source, hard shadows",
+    "render": "35mm film grain, shallow depth of field, 8k",
+    "reference": "《夜班》概念稿（示例值，替换为你的参考片）",
+    "source_images": [],
+    "extracted": {
+      "medium": "",
+      "line": "",
+      "color": "",
+      "light": "",
+      "texture": "",
+      "composition": ""
+    }
+  },
+  "global_negative": "extra fingers, deformed hands, extra limbs, bad anatomy, watermark, text, logo, blurry, lowres, jpeg artifacts",
+  "characters": [
+    {
+      "id": "C1",
+      "name": "陈默",
+      "role": "夜班保安",
+      "anchors": {
+        "age_range": "40-45",
+        "build": "stocky, slightly heavy shoulders",
+        "hair": "short greying crew cut",
+        "eyes": "deep-set, tired, dark brown",
+        "skin": "sallow, visible pores and stubble",
+        "marks": "small scar above left eyebrow",
+        "default_outfit": "navy security uniform, unbuttoned collar, black lanyard"
+      },
+      "prompts": {
+        "character_sheet": "43-year-old Chinese man, night-shift security guard, stocky build, short greying crew cut, deep-set tired eyes, sallow skin, small scar above left eyebrow, navy security uniform with unbuttoned collar, full body character sheet, front side and back views, same outfit and stance, flat white background, soft even studio light, orthographic, no cropping",
+        "front_closeup": "43-year-old Chinese man, night-shift security guard, stocky build, short greying crew cut, deep-set tired eyes, sallow skin, small scar above left eyebrow, navy security uniform with unbuttoned collar, half-body front closeup, looking into the lens, single window light from the left, clean background, natural pores and stubble, calm tired expression",
+        "expression_sheet": "43-year-old Chinese man, night-shift security guard, stocky build, short greying crew cut, deep-set tired eyes, sallow skin, small scar above left eyebrow, navy security uniform with unbuttoned collar, six-expression head sheet, same head angle and front-facing, neutral alert suppressed anger weary startled blank, evenly spaced panels, flat white background",
+        "wardrobe": "43-year-old Chinese man, night-shift security guard, stocky build, short greying crew cut, deep-set tired eyes, sallow skin, small scar above left eyebrow, navy security uniform with unbuttoned collar, three-quarter full body, same face and body, three outfits: on-duty uniform, off-duty worn jacket, rain-soaked night patrol coat, plain background, even light"
+      },
+      "negative": "extra fingers, deformed hands, extra limbs, bad anatomy, watermark, text, logo, blurry, lowres, inconsistent face",
+      "consistency_notes": "以 front_closeup 为锚点图，其余视图挂它作参考图；换场景只改光线与场景段。"
+    },
+    {
+      "id": "C2",
+      "name": "李队",
+      "role": "保安队长",
+      "anchors": {
+        "age_range": "48-54",
+        "build": "medium, thick waist",
+        "hair": "flat side-parted, half grey",
+        "eyes": "narrow, hooded",
+        "skin": "ruddy, oily sheen on forehead",
+        "marks": "gold watch, cigarette-stained fingers",
+        "default_outfit": "grey supervisor jacket over white shirt, worn leather shoes"
+      },
+      "prompts": {
+        "character_sheet": "51-year-old Chinese man, security team supervisor, thick waist, flat side-parted half-grey hair, narrow hooded eyes, ruddy oily skin, grey supervisor jacket over white shirt, worn leather shoes, full body character sheet, front side and back views, same outfit and stance, flat white background, soft even studio light, orthographic, no cropping",
+        "front_closeup": "51-year-old Chinese man, security team supervisor, thick waist, flat side-parted half-grey hair, narrow hooded eyes, ruddy oily skin, grey supervisor jacket over white shirt, worn leather shoes, half-body front closeup, looking into the lens, single window light from the left, clean background, natural pores and stubble, calm tired expression",
+        "expression_sheet": "51-year-old Chinese man, security team supervisor, thick waist, flat side-parted half-grey hair, narrow hooded eyes, ruddy oily skin, grey supervisor jacket over white shirt, worn leather shoes, six-expression head sheet, same head angle and front-facing, neutral alert suppressed anger weary startled blank, evenly spaced panels, flat white background",
+        "wardrobe": "51-year-old Chinese man, security team supervisor, thick waist, flat side-parted half-grey hair, narrow hooded eyes, ruddy oily skin, grey supervisor jacket over white shirt, worn leather shoes, three-quarter full body, same face and body, three outfits: on-duty uniform, off-duty worn jacket, rain-soaked night patrol coat, plain background, even light"
+      },
+      "negative": "extra fingers, deformed hands, extra limbs, bad anatomy, watermark, text, logo, blurry, lowres, inconsistent face",
+      "consistency_notes": "以 front_closeup 为锚点图，其余视图挂它作参考图；换场景只改光线与场景段。"
+    },
+    {
+      "id": "C3",
+      "name": "小周",
+      "role": "监控室值班员",
+      "anchors": {
+        "age_range": "24-28",
+        "build": "lean, slight hunch",
+        "hair": "messy black fringe under a cap",
+        "eyes": "quick, light brown",
+        "skin": "pale, young",
+        "marks": "clip-on badge, chapped lips",
+        "default_outfit": "black work cap, dark hoodie under uniform vest"
+      },
+      "prompts": {
+        "character_sheet": "26-year-old Chinese man, CCTV room operator, lean and slightly hunched, messy black fringe under a black work cap, quick light-brown eyes, pale skin, dark hoodie under uniform vest, full body character sheet, front side and back views, same outfit and stance, flat white background, soft even studio light, orthographic, no cropping",
+        "front_closeup": "26-year-old Chinese man, CCTV room operator, lean and slightly hunched, messy black fringe under a black work cap, quick light-brown eyes, pale skin, dark hoodie under uniform vest, half-body front closeup, looking into the lens, single window light from the left, clean background, natural pores and stubble, calm tired expression",
+        "expression_sheet": "26-year-old Chinese man, CCTV room operator, lean and slightly hunched, messy black fringe under a black work cap, quick light-brown eyes, pale skin, dark hoodie under uniform vest, six-expression head sheet, same head angle and front-facing, neutral alert suppressed anger weary startled blank, evenly spaced panels, flat white background",
+        "wardrobe": "26-year-old Chinese man, CCTV room operator, lean and slightly hunched, messy black fringe under a black work cap, quick light-brown eyes, pale skin, dark hoodie under uniform vest, three-quarter full body, same face and body, three outfits: on-duty uniform, off-duty worn jacket, rain-soaked night patrol coat, plain background, even light"
+      },
+      "negative": "extra fingers, deformed hands, extra limbs, bad anatomy, watermark, text, logo, blurry, lowres, inconsistent face",
+      "consistency_notes": "以 front_closeup 为锚点图，其余视图挂它作参考图；换场景只改光线与场景段。"
+    }
+  ]
+}
